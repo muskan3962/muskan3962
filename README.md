@@ -7,19 +7,20 @@
 
 ## 🚀 About Me
 
-* 🌱 Currently learning: Spring, JDBC
+* 🌱 Currently learning: Spring, JDBC,SpringBoot...
 * 🔥 Solving DSA problems
 * 🎯 Goal: Software Developer
+* 🔥 Practicing coding daily on LeetCode
 
 ---
 
 ## 🛠️ Tech Stack
 
 * Java
-* spring core
+* Spring Core
 * HTML, CSS
 * JDBC
-* spring jdbc
+* Spring jdbc
 
 ---
 
