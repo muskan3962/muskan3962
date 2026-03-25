@@ -10,7 +10,7 @@
 * 🌱 Currently learning: Spring, JDBC,SpringBoot...
 * 🔥 Solving DSA problems
 * 🎯 Goal: Software Developer
-* 🔥 Practicing coding daily on LeetCode
+
 
 ---
 
